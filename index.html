@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог разновидностей лис — подробная информация о видах семейства псовых с иллюстрациями">
+  <title>Каталог лис — разновидности и виды</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a class="logo" href="#">
+        <span class="logo-icon" aria-hidden="true">🦊</span>
+        <span>Каталог лис</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#about">О семействе</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-label">Семейство Canidae · род Vulpes и родственники</p>
+        <h1>Разновидности лис<br>мира</h1>
+        <p class="hero-text">
+          От рыжей обитательницы лесов Евразии до крошечного фенека пустыни Сахары —
+          лисы удивительно разнообразны. Изучайте виды, сравнивайте черты и открывайте
+          редких представителей рода.
+        </p>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-fox-ring">
+          <div class="hero-fox hero-fox--1"></div>
+          <div class="hero-fox hero-fox--2"></div>
+          <div class="hero-fox hero-fox--3"></div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="filters" id="catalog">
+      <div class="filters-inner">
+        <div class="search-box">
+          <label for="search" class="visually-hidden">Поиск по названию</label>
+          <input type="search" id="search" placeholder="Поиск по названию или латинскому имени…" autocomplete="off">
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Среда обитания:</span>
+          <div class="filter-chips" id="habitat-filters"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Размер:</span>
+          <div class="filter-chips" id="size-filters"></div>
+        </div>
+      </div>
+      <p class="results-count" id="results-count"></p>
+    </section>
+
+    <section class="catalog">
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>Ничего не найдено. Попробуйте изменить фильтры.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-grid">
+        <article class="about-card">
+          <h2>Что такое «лиса»?</h2>
+          <p>
+            В бытовом смысле «лисами» называют представителей рода <em>Vulpes</em> и близких
+            родов семейства псовых. Истинных лис около дюжины видов, но к ним часто
+            относят и родственников — серую лисицу, островную лису, крабоеда.
+          </p>
+        </article>
+        <article class="about-card">
+          <h2>Общие черты</h2>
+          <ul>
+            <li>Заострённая морда и большие уши</li>
+            <li>Пушистый хвост — «лисья кисть»</li>
+            <li>Отличный слух и нюх</li>
+            <li>Ночной и сумеречный образ жизни</li>
+            <li>Всеядный рацион: грызуны, птицы, ягоды, насекомые</li>
+          </ul>
+        </article>
+        <article class="about-card">
+          <h2>Классификация</h2>
+          <p>
+            Большинство «настоящих» лис — род <em>Vulpes</em> (12 видов). Серые и островные
+            лисы выделены в род <em>Urocyon</em>. Крабоед (<em>Cerdocyon thous</em>) —
+            единственный вид своего рода в Южной Америке.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Образовательный каталог · Фотографии: Wikimedia Commons</p>
+  </footer>
+
+  <dialog class="modal" id="fox-modal">
+    <div class="modal-inner">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

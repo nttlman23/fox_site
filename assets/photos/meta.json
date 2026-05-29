@@ -1,0 +1,22 @@
+{
+  "red-fox": {
+    "file": "assets/photos/red-fox.jpg",
+    "credit": "Murray Foubister / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "arctic-fox": {
+    "file": "assets/photos/arctic-fox.jpg",
+    "credit": "Masae / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "kit-fox": {
+    "file": "assets/photos/kit-fox.jpg",
+    "credit": "U.S. Fish and Wildlife Service / Wikimedia Commons, Public Domain"
+  },
+  "bengal-fox": {
+    "file": "assets/photos/bengal-fox.jpg",
+    "credit": "Shreeram M V / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pale-fox": {
+    "file": "assets/photos/pale-fox.jpg",
+    "credit": "Wikimedia Commons, CC BY-SA 4.0"
+  }
+}

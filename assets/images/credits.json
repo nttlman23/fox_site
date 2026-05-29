@@ -1,0 +1,34 @@
+{
+  "red-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alaska_Red_Fox_%28Vulpes_vulpes%29.jpg/960px-Alaska_Red_Fox_%28Vulpes_vulpes%29.jpg",
+    "title": ""
+  },
+  "arctic-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/ArcticFoxSummer.jpg/960px-ArcticFoxSummer.jpg",
+    "title": ""
+  },
+  "corsac-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Vulpes_corsac.jpg/960px-Vulpes_corsac.jpg",
+    "title": ""
+  },
+  "gray-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gray_Fox%2C_Urocyon_cinereoargenteus_%2830372612273%29.jpg/960px-Gray_Fox%2C_Urocyon_cinereoargenteus_%2830372612273%29.jpg",
+    "title": ""
+  },
+  "bengal-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Bengal_Fox_-_Shreeram_M_V_-_Rajasthan%2C_India.jpg/960px-Bengal_Fox_-_Shreeram_M_V_-_Rajasthan%2C_India.jpg",
+    "title": ""
+  },
+  "pale-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Atlas_zu_der_Reise_im_n%C3%B6rdlichen_Afrika_%28Taf._11%29_%286813066602%29.jpg/960px-Atlas_zu_der_Reise_im_n%C3%B6rdlichen_Afrika_%28Taf._11%29_%286813066602%29.jpg",
+    "title": "File:Atlas zu der Reise im nördlichen Afrika (Taf. 11) (6813066602).jpg"
+  },
+  "island-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Island_Fox_-_Urocyon_littoralis_santacruzae_%2842668056564%29.jpg/960px-Island_Fox_-_Urocyon_littoralis_santacruzae_%2842668056564%29.jpg",
+    "title": "File:Island Fox - Urocyon littoralis santacruzae (42668056564).jpg"
+  },
+  "crab-eating-fox": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cerdocyon_thous%2C_Colombia_El_Dorado_1.jpg",
+    "title": "File:Cerdocyon thous, Colombia El Dorado 1.jpg"
+  }
+}
